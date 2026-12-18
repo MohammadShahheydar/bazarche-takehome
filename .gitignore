@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+data/.cache/
+.idea/
+node_modules/
+dist/
+.venv/
+.image-cache/
+test-results/

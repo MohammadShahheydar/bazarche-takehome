@@ -1,0 +1,6 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "evaluation": "existing development labels; not independent",
+  "requested": 114,
+  "error_type": "LLMUnavailable"
+}
